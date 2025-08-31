@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        margin: 200px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      div {
+        display: grid;
+        grid-template-columns: repeat(6, 80px);
+        grid-template-rows: repeat(3, 80px);
+        gap: 15px;
+      }
+
+      p {
+        background-color: rgb(255, 178, 11);
+
+        border-radius: 10px;
+      }
+      p:hover {
+        scale: 1.05;
+        box-shadow: 5px 5px 8px rgba(143, 143, 143, 0.493);
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+      <p>.</p>
+    </div>
+  </body>
+</html>
